@@ -335,6 +335,7 @@ Identificação operacional: **Nassau Ticket**
 |---|---|---|
 | Karllyson Paula | 01861379 | Testador |
 | Marconi Farias Araújo | 01783919 | Scrum Master e Desenvolvedor |
+| Kauã Vinicius Correia | 01814902 | Desenvolvedor e Documentador |
 | Gustavo Buled Martins | 01797483 | Desenvolvedor |
 | Sérgio Luiz dos Santos Neto | 01819969 | Desenvolvedor e Testador |
 | Pedro Henrique Rodrigues da Silva | 01794091 | Documentador |
